@@ -8,6 +8,7 @@
 
 import { createLyricsPanel } from './panel.mjs';
 import { installRouting } from './routing.mjs?queue=2';
+import { installRecommendations } from './recommendations.mjs?v=1.2.1';
 
 const PROVIDER_LABELS = {
     auto: '自动（按可用音源）',
@@ -168,6 +169,7 @@ export default function activate(folium) {
     };
     const routing = installRouting(folium, () => settings().enabled !== false);
     onDispose(routing);
+    onDispose(installRecommendations(folium));
 
     const statusSection = {
         currentTrack: null,
