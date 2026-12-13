@@ -1,0 +1,15 @@
+{
+  "folium": 1,
+  "id": "soda-stage",
+  "name": "汽水舞台",
+  "version": "1.1.0",
+  "author": "本地定制 · 基于 furry-maimai-fork 的 SMTC Bridge",
+  "description": "汽水音乐 1.0.2 优先直放。试听或受限时交给已打开的汽水电脑版，客户端未打开时等待 30 秒再切歌。支持 Folia 0.8.2 Windows 版。",
+  "main": "index.cjs",
+  "client": "client.mjs",
+  "permissions": [
+    "filesystem.data",
+    "playback.control"
+  ],
+  "folia": ">=0.8.2"
+}
