@@ -4,10 +4,10 @@
 
 两个 zip 文件都**无需解压**，直接在 Folia 里导入即可，请按顺序导入：
 
-1. 先导入 **qishui-1.0.2.zip**（汽水音乐 1.0.2 音源），安装并启用；
-2. 再导入 **soda-stage-1.1.0.zip**（汽水舞台，本仓库的模组），安装并启用。
+1. 先导入 **[qishui-1.0.2.zip](https://github.com/amos101799/qishui-stage/releases/download/v1.1.0/qishui-1.0.2.zip)**（汽水音乐 1.0.2 音源，点击即可下载），安装并启用；
+2. 再导入 **[soda-stage-1.1.0.zip](https://github.com/amos101799/qishui-stage/releases/download/v1.1.0/soda-stage-1.1.0.zip)**（汽水舞台，本仓库的模组，点击即可下载），安装并启用。
 
-soda-stage-1.1.0.zip 也可以在本仓库的 [Releases](https://github.com/amos101799/qishui-stage/releases) 里下载。导入后在设置 → 音源 → 接管与覆盖确认已使用官方汽水音乐 1.0.2。
+两个安装包也可以在本仓库的 [Releases](https://github.com/amos101799/qishui-stage/releases) 里下载。导入后在设置 → 音源 → 接管与覆盖确认已使用官方汽水音乐 1.0.2。
 
 2026-12-13 本地改版，基于 [SMTC Bridge 0.5.0](https://github.com/furry-maimai-fork/smtc-bridge/tree/cc95367a1e2746e4c8503f3ca7f9901d600bb39f)，作者 furry-maimai-fork。沿用 AGPL-3.0，包内含完整源码和许可证。改动包括只连接汽水、加入播放按钮、独立命令和模组标识。原版市场签名仅适用于原版。
   
