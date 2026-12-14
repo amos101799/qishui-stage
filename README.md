@@ -4,8 +4,8 @@
 
 两个 zip 文件都**无需解压**，直接在 Folia 里导入即可，请按顺序导入：
 
-1. 先导入 **[qishui-1.0.2.zip](https://github.com/amos101799/qishui-stage/releases/download/v1.2.1/qishui-1.0.2.zip)**（汽水音乐 1.0.2 音源，点击即可下载），安装并启用；
-2. 再导入 **[soda-stage-1.2.1.zip](https://github.com/amos101799/qishui-stage/releases/download/v1.2.1/soda-stage-1.2.1.zip)**（汽水舞台，本仓库的模组，点击即可下载），安装并启用。
+1. 先导入 **[qishui-1.0.2.zip](https://github.com/amos101799/qishui-stage/releases/download/v1.2.2/qishui-1.0.2.zip)**（汽水音乐 1.0.2 音源，点击即可下载），安装并启用；
+2. 再导入 **[soda-stage-1.2.2.zip](https://github.com/amos101799/qishui-stage/releases/download/v1.2.2/soda-stage-1.2.2.zip)**（汽水舞台，本仓库的模组，点击即可下载），安装并启用。
 
 两个安装包也可以在本仓库的 [Releases](https://github.com/amos101799/qishui-stage/releases) 里下载。导入后在设置 → 音源 → 接管与覆盖确认已使用官方汽水音乐 1.0.2。
 
@@ -13,6 +13,8 @@
 
 2026-12-13 本地改版，基于 [SMTC Bridge 0.5.0](https://github.com/furry-maimai-fork/smtc-bridge/tree/cc95367a1e2746e4c8503f3ca7f9901d600bb39f)，作者 furry-maimai-fork。沿用 AGPL-3.0，包内含完整源码和许可证。改动包括只连接汽水、加入播放按钮、独立命令和模组标识。原版市场签名仅适用于原版。
   
+1.2.2（2026-12-14）仅修正作者署名（mod.json 的 author 改为 amos101799），功能与 1.2.1 相同。
+
 1.2.1（2026-12-14）适配 Windows Folia 0.8.2（2ac1f62）和汽水音乐 3.9.0。**v1.2.1 新增「播放推荐」：无需选歌，直接播放推荐歌曲。**安装并启用本模组，在设置 → 音源 → 接管与覆盖确认已使用官方汽水音乐 1.0.2。在汽水歌单、探索或搜索结果直接点播。完整音频由 Folia 播放，受限或试听时通过 luna 协议让汽水电脑版按曲目 ID 播放。客户端未打开会提示，30 秒内打开可自动接续，超时请求 Folia 下一首。播放权限由汽水账号决定。
 
 播放推荐：在「书库 → 汽水」点「模式」选择听歌场景，或点下方的圆形播放图标展开「播放推荐」。两侧使用 Folia「探索」的无限封面墙预览当前账号的私人 FM 歌曲，横幅会自动拼接本批歌曲的封面。按住鼠标左键向任意方向拖动，封面会循环出现。点右侧「播放」才会从这批歌的第一首开始，切换到其它标签后入口缩回图标。通过 playback.queue 创建并滚动更新播放队列，离队尾还有 6 首时自动获取下一批。通常避开最近 30 首，歌源连续重复时可缩短间隔。选择其他歌单、手动修改队列或切换音源会结束自动补歌。
